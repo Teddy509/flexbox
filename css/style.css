@@ -1,0 +1,53 @@
+.Container1 {
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    color: rgb(6, 0, 12);
+    padding: 20px;
+    background-color: #d3d3d3;
+}
+
+.Container2 { margin-top: 20px;
+    border-style: solid;
+    display: flex;
+    flex-direction: row;
+    color: rgb(4, 0, 7);
+    padding: 10px;
+    background-color:#87cefa
+}
+.box1 {
+    border-style: solid; margin: 10px;
+    display: flex;
+    flex-direction: column;
+    color: rgb(2, 0, 3);
+    padding: 5px;
+    background-color: #EA967A;
+    width: 400px;
+}
+
+.box2 {
+    border-style:dotted; margin: 10px;
+    display: flex;
+    flex-direction: column;
+    color: rgb(3, 0, 5);
+    padding: 5px; background-color: #80FF00;
+    width: 400px;
+}
+
+.containerA {
+    border-style: solid;
+    display: flex;
+    color: rgb(5, 0, 2);
+    margin: 15px;
+    background-color:#FF69B3 ; padding: 10px;
+}
+
+.containerc {
+    border-style: solid;
+    display: flex;
+    color: rgb(5, 0, 2);
+    margin: 15px;
+    background-color:#EE82EF ; padding: 10px;
+    width: 200px;
+}
+
